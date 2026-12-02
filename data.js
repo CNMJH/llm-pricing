@@ -73,8 +73,8 @@ window.PRICING_DATA = {
         {
           "name": "GPT-5.6 Sol",
           "api": "gpt-5.6-sol",
-          "input": 4.0,
-          "output": 20.0,
+          "input": 5.0,
+          "output": 30.0,
           "ctx": "1M",
           "badge": "新一代"
         },
@@ -320,8 +320,8 @@ window.PRICING_DATA = {
         {
           "name": "DeepSeek V4-Flash",
           "api": "deepseek-v4-flash",
-          "input": 0.09,
-          "output": 0.18,
+          "input": 0.12,
+          "output": 0.17,
           "ctx": "1M",
           "badge": "便宜",
           "note": "1M 上下文，384K 最大输出，默认思考模式。"
@@ -329,8 +329,8 @@ window.PRICING_DATA = {
         {
           "name": "DeepSeek V4-Pro",
           "api": "deepseek-v4-pro",
-          "input": 0.6018,
-          "output": 1.5086,
+          "input": 0.8882,
+          "output": 1.5082,
           "ctx": "1M",
           "badge": "旗舰",
           "note": "1M 上下文，384K 最大输出。"
@@ -573,6 +573,6 @@ window.PRICING_DATA = {
       ]
     }
   ],
-  "updatedAt": "2026-11-30",
-  "cnyRate": 6.6639
+  "updatedAt": "2026-12-02",
+  "cnyRate": 6.6774
 };
