@@ -320,8 +320,8 @@ window.PRICING_DATA = {
         {
           "name": "DeepSeek V4-Flash",
           "api": "deepseek-v4-flash",
-          "input": 0.12,
-          "output": 0.17,
+          "input": 0.09,
+          "output": 0.18,
           "ctx": "1M",
           "badge": "便宜",
           "note": "1M 上下文，384K 最大输出，默认思考模式。"
@@ -373,7 +373,7 @@ window.PRICING_DATA = {
           "name": "GLM-4.7",
           "input": 0.4,
           "output": 1.75,
-          "ctx": "200K"
+          "ctx": "198K"
         },
         {
           "api": "glm-4.7-flash",
@@ -573,6 +573,6 @@ window.PRICING_DATA = {
       ]
     }
   ],
-  "updatedAt": "2026-12-02",
-  "cnyRate": 6.6774
+  "updatedAt": "2026-12-03",
+  "cnyRate": 6.675
 };
