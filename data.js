@@ -73,8 +73,8 @@ window.PRICING_DATA = {
         {
           "name": "GPT-5.6 Sol",
           "api": "gpt-5.6-sol",
-          "input": 5.5,
-          "output": 33.0,
+          "input": 5.0,
+          "output": 30.0,
           "ctx": "1M",
           "badge": "新一代"
         },
@@ -329,8 +329,8 @@ window.PRICING_DATA = {
         {
           "name": "DeepSeek V4-Pro",
           "api": "deepseek-v4-pro",
-          "input": 0.89,
-          "output": 1.5069,
+          "input": 0.8882,
+          "output": 1.5075,
           "ctx": "1M",
           "badge": "旗舰",
           "note": "1M 上下文，384K 最大输出。"
@@ -357,8 +357,8 @@ window.PRICING_DATA = {
         {
           "api": "glm-5.1",
           "name": "GLM-5.1",
-          "input": 0.9394,
-          "output": 2.9524,
+          "input": 1.4,
+          "output": 4.4,
           "ctx": "200K"
         },
         {
@@ -425,8 +425,8 @@ window.PRICING_DATA = {
         {
           "api": "qwen3.7-plus",
           "name": "Qwen3.7-Plus",
-          "input": 0.2208,
-          "output": 0.8808,
+          "input": 0.32,
+          "output": 1.28,
           "ctx": "1M"
         },
         {
@@ -573,6 +573,6 @@ window.PRICING_DATA = {
       ]
     }
   ],
-  "updatedAt": "2026-12-14",
-  "cnyRate": 6.688
+  "updatedAt": "2026-12-15",
+  "cnyRate": 6.7017
 };
