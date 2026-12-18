@@ -329,8 +329,8 @@ window.PRICING_DATA = {
         {
           "name": "DeepSeek V4-Pro",
           "api": "deepseek-v4-pro",
-          "input": 0.8451,
-          "output": 1.5381,
+          "input": 0.8812,
+          "output": 1.5082,
           "ctx": "1M",
           "badge": "旗舰",
           "note": "1M 上下文，384K 最大输出。"
@@ -371,8 +371,8 @@ window.PRICING_DATA = {
         {
           "api": "glm-4.7",
           "name": "GLM-4.7",
-          "input": 0.4,
-          "output": 1.75,
+          "input": 0.6,
+          "output": 2.2,
           "ctx": "198K"
         },
         {
@@ -573,6 +573,6 @@ window.PRICING_DATA = {
       ]
     }
   ],
-  "updatedAt": "2026-12-17",
-  "cnyRate": 6.7119
+  "updatedAt": "2026-12-18",
+  "cnyRate": 6.713
 };
