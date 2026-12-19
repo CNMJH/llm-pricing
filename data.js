@@ -357,22 +357,22 @@ window.PRICING_DATA = {
         {
           "api": "glm-5.1",
           "name": "GLM-5.1",
-          "input": 1.4,
-          "output": 4.4,
+          "input": 0.94,
+          "output": 2.95,
           "ctx": "200K"
         },
         {
           "api": "glm-5",
           "name": "GLM-5",
-          "input": 1.0,
-          "output": 3.2,
+          "input": 0.6,
+          "output": 1.92,
           "ctx": "200K"
         },
         {
           "api": "glm-4.7",
           "name": "GLM-4.7",
-          "input": 0.6,
-          "output": 2.2,
+          "input": 0.4,
+          "output": 1.75,
           "ctx": "198K"
         },
         {
@@ -573,6 +573,6 @@ window.PRICING_DATA = {
       ]
     }
   ],
-  "updatedAt": "2026-12-18",
-  "cnyRate": 6.713
+  "updatedAt": "2026-12-19",
+  "cnyRate": 6.7103
 };
