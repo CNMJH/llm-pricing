@@ -357,8 +357,8 @@ window.PRICING_DATA = {
         {
           "api": "glm-5.1",
           "name": "GLM-5.1",
-          "input": 0.94,
-          "output": 2.95,
+          "input": 0.966,
+          "output": 3.036,
           "ctx": "200K"
         },
         {
@@ -573,6 +573,6 @@ window.PRICING_DATA = {
       ]
     }
   ],
-  "updatedAt": "2026-12-19",
-  "cnyRate": 6.7103
+  "updatedAt": "2026-12-20",
+  "cnyRate": 6.7135
 };
