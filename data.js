@@ -329,8 +329,8 @@ window.PRICING_DATA = {
         {
           "name": "DeepSeek V4-Pro",
           "api": "deepseek-v4-pro",
-          "input": 0.8812,
-          "output": 1.5082,
+          "input": 0.8063,
+          "output": 1.5652,
           "ctx": "1M",
           "badge": "旗舰",
           "note": "1M 上下文，384K 最大输出。"
@@ -573,6 +573,6 @@ window.PRICING_DATA = {
       ]
     }
   ],
-  "updatedAt": "2026-12-20",
-  "cnyRate": 6.7135
+  "updatedAt": "2026-12-21",
+  "cnyRate": 6.7084
 };
