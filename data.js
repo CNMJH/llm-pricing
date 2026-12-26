@@ -573,6 +573,6 @@ window.PRICING_DATA = {
       ]
     }
   ],
-  "updatedAt": "2026-12-25",
-  "cnyRate": 6.6887
+  "updatedAt": "2026-12-26",
+  "cnyRate": 6.6886
 };
